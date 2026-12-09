@@ -10,7 +10,7 @@ import os
 
 RECIPE = " ".join(
     [
-        "Moiselle, 10 ml, drops: T 6 orange,",
+        "Golden Moiselle, 10 ml, drops: T 6 orange,",
         "3 mandarin, 3 bergamot, 2 orange blossom;",
         "H 5 Turkish rose, 3 jasmine, 2 ylang ylang,",
         "1 mimosa; B 4 patchouli, 3 white musk, 2 vanilla,",
